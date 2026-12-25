@@ -1,4 +1,4 @@
-### 👋 嗨，我是 [Jericho Knox/HJimmyK]
+### 👋 嗨，我是贺锦坤 / Jinkun He
 
 一名独立开发者，也在部分领域进行独立，目前正在攻读工科博士学位。
 An independent developer, who also works independently in certain fields, is currently pursuing a PhD in engineering.
